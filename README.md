@@ -96,13 +96,15 @@ Self‑hosted n8n on your own server, custom Code nodes, sub‑workflows, queues
 
 ```mermaid
 flowchart LR
-    A["📥 Trigger<br/>form · webhook · order · message"] --> B["⚙️ n8n<br/>validate & transform"]
-    B --> C{"🤖 AI step<br/>classify · extract · reply"}
-    C --> D["🗂️ CRM / Sheets / DB"]
-    C --> E["💬 WhatsApp / Telegram / Email"]
-    D --> F["📊 Report & alerts"]
+    A["📥 Trigger"] --> B["⚙️ n8n"]
+    B --> C{"🤖 AI"}
+    C --> D["🗂️ CRM / DB"]
+    C --> E["💬 WhatsApp"]
+    D --> F["📊 Report"]
     E --> F
 ```
+
+<sub>Form, webhook, order or message → validate and transform → AI classifies, extracts or replies → data lands in your CRM and your customer gets an answer → you get the report.</sub>
 
 <br />
 
@@ -112,7 +114,7 @@ flowchart LR
 
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/OpenAI-111111?style=for-the-badge" alt="OpenAI" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI" />
 <img src="https://img.shields.io/badge/Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
 <img src="https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white" alt="Airtable" />
