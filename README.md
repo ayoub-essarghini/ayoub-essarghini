@@ -2,12 +2,12 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:312E81,100:EA4B71&height=240&section=header&text=Ayoub%20Es%20Sarghini&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=n8n%20AUTOMATION%20%26%20AI%20AGENT%20EXPERT%20%20%C2%B7%20%20SOFTWARE%20ENGINEER&descSize=14&descAlignY=58" alt="Ayoub Es Sarghini, n8n automation and AI agent expert, software engineer" />
 
-<a href="https://www.ayoub-essarghini.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=EA4B71&center=true&vCenter=true&width=620&lines=I+automate+the+work+your+team+repeats+every+day.;I+build+AI+agents+that+work+inside+your+business.;n8n+workflows+%C2%B7+AI+agents+%C2%B7+API+integrations;Engineer+first%2C+so+the+automations+don't+break." alt="I automate the work your team repeats every day. n8n workflows, AI agents and API integrations." /></a>
+<a href="https://ayoub-essarghini.com/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=EA4B71&center=true&vCenter=true&width=620&lines=I+automate+the+work+your+team+repeats+every+day.;I+build+AI+agents+that+work+inside+your+business.;n8n+workflows+%C2%B7+AI+agents+%C2%B7+API+integrations;Engineer+first%2C+so+the+automations+don't+break." alt="I automate the work your team repeats every day. n8n workflows, AI agents and API integrations." /></a>
 
 <br />
 
-<a href="https://www.ayoub-essarghini.dev/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:a.essarghiniy@gmail.com?subject=n8n%20automation%20project"><img src="https://img.shields.io/badge/Hire_me-n8n_%26_AI_agents-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Hire me for n8n and AI agent projects" /></a>
+<a href="https://ayoub-essarghini.com/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:contact@ayoub-essarghini.com?subject=n8n%20automation%20project"><img src="https://img.shields.io/badge/Hire_me-n8n_%26_AI_agents-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Hire me for n8n and AI agent projects" /></a>
 <a href="https://www.linkedin.com/in/ayoub-es-sarghini-839973212"><img src="https://img.shields.io/badge/LinkedIn-312E81?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://fahemnitech.com"><img src="https://img.shields.io/badge/Fahemni_Tech-7C3AED?style=for-the-badge&logo=tiktok&logoColor=white" alt="Fahemni Tech, tech explained in Darija" /></a>
 
@@ -90,6 +90,11 @@ Self‑hosted n8n on your own server, custom Code nodes, sub‑workflows, queues
 </tr>
 </table>
 
+### Real workflows I've shipped
+
+- **[Website lead capture & Telegram alerts ↗](https://ayoub-essarghini.com/work/website-lead-capture-telegram)**: form submissions validated, de‑duplicated and delivered to Telegram with delivery tracking.
+- **[Outreach email approval via Telegram ↗](https://ayoub-essarghini.com/work/outreach-email-approval-telegram)**: email drafts reviewed in Telegram, approved or skipped, then sent by a scheduled worker.
+
 <br />
 
 ### How a typical workflow looks
@@ -136,7 +141,7 @@ flowchart LR
 
 ## 🛠️ 04 / Engineering background
 
-The software side is what makes my automations reliable. A few public projects:
+The software side is what makes my automations reliable. I work as a **Full‑Stack Software Engineer** (Java, Spring Boot, Angular) and have shipped backends and apps for clients since 2022. A few public projects:
 
 <table>
 <tr>
@@ -200,7 +205,7 @@ The software side is what makes my automations reliable. A few public projects:
 | Area | Technologies |
 | :--- | :--- |
 | **Automation & AI** | n8n · AI agents · RAG · MCP · Webhooks · REST & GraphQL APIs · Code nodes |
-| **Backend** | Java · Spring Boot · Node.js · Express · Fastify |
+| **Backend** | Java · Spring Boot · Kotlin · Node.js · Laravel · Express |
 | **Frontend** | TypeScript · React · Next.js · Angular · Tailwind CSS |
 | **Data** | PostgreSQL · MySQL · MongoDB · Supabase · RabbitMQ |
 | **Infrastructure** | Docker · Kubernetes · Linux · Argo CD · Git |
@@ -229,11 +234,11 @@ The software side is what makes my automations reliable. A few public projects:
 
 Tell me what you do by hand every day, and I'll show you how n8n and an AI agent can do it for you.
 
-**[contact@ayoub-essarghini.dev](mailto:a.essarghiniy@gmail.com?subject=n8n%20automation%20project)**
+**[contact@ayoub-essarghini.com](mailto:contact@ayoub-essarghini.com?subject=n8n%20automation%20project)**
 
 <br />
 
-[Portfolio](https://www.ayoub-essarghini.dev/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ayoub-es-sarghini-839973212) &nbsp; · &nbsp; [Fahemni Tech](https://fahemnitech.com) &nbsp; · &nbsp; [Public repositories](https://github.com/ayoub-essarghini?tab=repositories&type=public)
+[Portfolio](https://ayoub-essarghini.com/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ayoub-es-sarghini-839973212) &nbsp; · &nbsp; [Fahemni Tech](https://fahemnitech.com) &nbsp; · &nbsp; [Public repositories](https://github.com/ayoub-essarghini?tab=repositories&type=public)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:312E81,100:EA4B71&height=110&section=footer" alt="" />
 
