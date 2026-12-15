@@ -1,13 +1,13 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:312E81,100:EA4B71&height=240&section=header&text=Ayoub%20Es%20Sarghini&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=n8n%20AUTOMATION%20%26%20AI%20AGENT%20EXPERT%20%20%C2%B7%20%20SOFTWARE%20ENGINEER&descSize=14&descAlignY=58" alt="Ayoub Es Sarghini, n8n automation and AI agent expert, software engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:312E81,100:EA4B71&height=240&section=header&text=Ayoub%20Es%20Sarghini&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=n8n%20AUTOMATION%20AND%20AI%20AGENT%20EXPERT%20%20%C2%B7%20%20SOFTWARE%20ENGINEER&descSize=14&descAlignY=58" alt="Ayoub Es Sarghini, n8n automation and AI agent expert, software engineer" />
 
 <a href="https://ayoub-essarghini.com/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=EA4B71&center=true&vCenter=true&width=620&lines=I+automate+the+work+your+team+repeats+every+day.;I+build+AI+agents+that+work+inside+your+business.;n8n+workflows+%C2%B7+AI+agents+%C2%B7+API+integrations;Engineer+first%2C+so+the+automations+don't+break." alt="I automate the work your team repeats every day. n8n workflows, AI agents and API integrations." /></a>
 
 <br />
 
 <a href="https://ayoub-essarghini.com/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:contact@ayoub-essarghini.com?subject=n8n%20automation%20project"><img src="https://img.shields.io/badge/Hire_me-n8n_%26_AI_agents-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Hire me for n8n and AI agent projects" /></a>
+<a href="mailto:contact@ayoub-essarghini.com?subject=n8n%20automation%20project"><img src="https://img.shields.io/badge/Hire_me_for_n8n_and_AI_agents-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Hire me for n8n and AI agent projects" /></a>
 <a href="https://www.linkedin.com/in/ayoub-es-sarghini-839973212"><img src="https://img.shields.io/badge/LinkedIn-312E81?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://fahemnitech.com"><img src="https://img.shields.io/badge/Fahemni_Tech-7C3AED?style=for-the-badge&logo=tiktok&logoColor=white" alt="Fahemni Tech, tech explained in Darija" /></a>
 
