@@ -1,145 +1,90 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=230&section=header&text=Ayoub%20Es%20Sarghini&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%20%2F%20%20MOROCCO&descSize=14&descAlignY=60" alt="Ayoub Es Sarghini — Software Engineer based in Morocco" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:312E81,100:EA4B71&height=240&section=header&text=Ayoub%20Es%20Sarghini&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=n8n%20AUTOMATION%20EXPERT%20%20%C2%B7%20%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=58" alt="Ayoub Es Sarghini, n8n automation expert and software engineer" />
 
-### From application code to the systems underneath.
-
-Java backends, full-stack development, and a curiosity for how things work.
+<a href="https://www.ayoub-essarghini.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=EA4B71&center=true&vCenter=true&width=620&lines=I+automate+the+work+your+team+repeats+every+day.;n8n+workflows+%C2%B7+AI+agents+%C2%B7+API+integrations;Engineer+first%2C+so+the+automations+don't+break." alt="I automate the work your team repeats every day. n8n workflows, AI agents and API integrations." /></a>
 
 <br />
 
-<a href="https://www.ayoub-essarghini.com/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.ayoub-essarghini.dev/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:a.essarghiniy@gmail.com?subject=n8n%20automation%20project"><img src="https://img.shields.io/badge/Hire_me_for_n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Hire me for an n8n project" /></a>
 <a href="https://www.linkedin.com/in/ayoub-es-sarghini-839973212"><img src="https://img.shields.io/badge/LinkedIn-312E81?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:ayoubes9922@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://fahemnitech.com"><img src="https://img.shields.io/badge/Fahemni_Tech-7C3AED?style=for-the-badge&logo=tiktok&logoColor=white" alt="Fahemni Tech, tech explained in Darija" /></a>
 
 <br /><br />
 
-<sub>1337 UM6P · 42 Network · Morocco · Open to opportunities and collaboration</sub>
+<sub>1337 UM6P · 42 Network · Morocco 🇲🇦 · Open to automation projects, freelance work and collaboration</sub>
 
 </div>
 
 <br />
 
-## 01 / About me
+## ⚡ 01 / What I do
 
-I'm a software engineer working with **Java, Spring Boot, Angular, React, and Next.js**.
+I'm a **software engineer who specializes in n8n automation**. I connect the tools a business already uses (forms, CRMs, stores, spreadsheets, messaging apps and AI models) into workflows that run on their own.
 
-I enjoy building applications and understanding the mechanisms behind them. My public projects include an HTTP server in C++, a TypeScript frontend framework, a game AI, and a real-time multiplayer application.
-
-I'm interested in **system design, domain-driven design, and distributed systems**. I also work with **n8n** for workflow automation.
+My background is in **Java, Spring Boot, TypeScript and systems programming**, so my automations are built like software: clean data flow, error handling, retries, logging and self-hosted deployments with Docker.
 
 <br />
 
-## 02 / Selected projects
+## 🔁 02 / What I can automate for you
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 01 · Gomoku
+### 🎯 Leads & CRM
 
-**Game AI & algorithms**
+Capture leads from forms, ads and DMs, enrich them, score them and push them to your CRM or Google Sheets, then notify your team instantly.
 
-A C++ strategy game with an SFML interface and a custom AI opponent. The search combines minimax, alpha-beta pruning, iterative deepening, and a transposition table.
-
-Includes capture mechanics, rule variants, move suggestions, and undo/redo.
-
-<sub><strong>C++ · SFML · Minimax · Bitboards</strong></sub>
-
-<br /><br />
-
-<a href="https://github.com/ayoub-essarghini/gomoku"><strong>Explore Gomoku ↗</strong></a>
+<sub><strong>Webhooks · HubSpot · Sheets · Telegram</strong></sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 02 · WebServer
+### 🛒 E‑commerce & COD
 
-**Networking & systems**
+Order confirmation flows, stock and status sync, WhatsApp follow‑ups and delivery tracking for Shopify and cash‑on‑delivery stores.
 
-An HTTP server implemented in C++ with non-blocking sockets and epoll for handling connections.
+<sub><strong>Shopify · WhatsApp · Sheets · REST APIs</strong></sub>
 
-Includes HTTP parsing, configurable server settings, request handling, and CGI execution.
+</td>
+<td width="33%" valign="top">
 
-<sub><strong>C++ · POSIX Sockets · epoll · CGI</strong></sub>
+### 🤖 AI agents
 
-<br /><br />
+AI assistants and agents inside n8n that answer customers, classify messages, extract data from documents and draft replies.
 
-<a href="https://github.com/ayoub-essarghini/WebServer"><strong>Explore WebServer ↗</strong></a>
+<sub><strong>Claude · OpenAI · Gemini · RAG · Tools</strong></sub>
 
 </td>
 </tr>
-
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 03 · RobotoJs
+### 📲 Content & social
 
-**Frontend framework internals**
+Content pipelines that schedule posts, repurpose videos, generate captions and track performance across Instagram and TikTok.
 
-A custom TypeScript frontend framework exploring components, virtual DOM rendering, state management, effects, and routing.
-
-A closer look at what happens between a component function and the browser DOM.
-
-<sub><strong>TypeScript · Virtual DOM · State · Routing</strong></sub>
-
-<br /><br />
-
-<a href="https://github.com/ayoub-essarghini/RobotoJs"><strong>Explore RobotoJs ↗</strong></a>
+<sub><strong>Meta API · AI captions · Scheduling</strong></sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 04 · Red Tetris
+### 📊 Reports & ops
 
-**Real-time multiplayer**
+Daily and weekly reports, invoice and payment alerts, data syncing between apps and internal dashboards, without manual copy‑paste.
 
-A multiplayer Tetris application with React, Node.js, and Socket.io. Players compete in rooms using a shared piece sequence.
-
-Includes game modes, opponent previews, chat, and backend unit and integration tests.
-
-<sub><strong>React · Node.js · Socket.io · Vitest</strong></sub>
-
-<br /><br />
-
-<a href="https://github.com/ayoub-essarghini/Red_Tetris"><strong>Explore Red Tetris ↗</strong></a>
+<sub><strong>Stripe · Gmail · Notion · PostgreSQL</strong></sub>
 
 </td>
-</tr>
+<td width="33%" valign="top">
 
-<tr>
-<td width="50%" valign="top">
+### 🧱 Self‑hosting & custom code
 
-### 05 · cub3d
+Self‑hosted n8n on your own server, custom Code nodes, sub‑workflows, queues and monitoring for workflows that must not fail.
 
-**Graphics & low-level programming**
-
-A first-person maze renderer built in C using DDA raycasting.
-
-Includes textured walls, player movement, map parsing and validation, with doors and a minimap in the bonus implementation.
-
-<sub><strong>C · Raycasting · DDA · Map Parsing</strong></sub>
-
-<br /><br />
-
-<a href="https://github.com/ayoub-essarghini/cub3d"><strong>Explore cub3d ↗</strong></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 06 · Inception of Things
-
-**Infrastructure & deployment**
-
-A Kubernetes infrastructure project with K3s/K3d clusters, application routing, and automated synchronization through Argo CD.
-
-Includes Vagrant environments and a GitLab setup in the bonus section.
-
-<sub><strong>Kubernetes · K3s · K3d · Argo CD · Vagrant</strong></sub>
-
-<br /><br />
-
-<a href="https://github.com/ayoub-essarghini/IOT-inception-of-things"><strong>Explore Inception of Things ↗</strong></a>
+<sub><strong>Docker · Linux · JavaScript · Postgres</strong></sub>
 
 </td>
 </tr>
@@ -147,15 +92,104 @@ Includes Vagrant environments and a GitLab setup in the bonus section.
 
 <br />
 
-## 03 / Technologies I work with
+### How a typical workflow looks
+
+```mermaid
+flowchart LR
+    A["📥 Trigger<br/>form · webhook · order · message"] --> B["⚙️ n8n<br/>validate & transform"]
+    B --> C{"🤖 AI step<br/>classify · extract · reply"}
+    C --> D["🗂️ CRM / Sheets / DB"]
+    C --> E["💬 WhatsApp / Telegram / Email"]
+    D --> F["📊 Report & alerts"]
+    E --> F
+```
+
+<br />
+
+## 🧰 03 / Automation stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,ts,angular,react,nextjs,nodejs,python,cpp,c,postgres,mongodb,docker,kubernetes,linux,git&perline=8" alt="Java, Spring, TypeScript, Angular, React, Next.js, Node.js, Python, C++, C, PostgreSQL, MongoDB, Docker, Kubernetes, Linux, and Git" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/OpenAI-111111?style=for-the-badge" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+<img src="https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white" alt="Airtable" />
+<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+<img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot" />
+<br />
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+<img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 
-<br /><br />
+</div>
 
-<img src="https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n workflow automation" />
+<br />
+
+## 🛠️ 04 / Engineering background
+
+The software side is what makes my automations reliable. A few public projects:
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[Gomoku ↗](https://github.com/ayoub-essarghini/gomoku)**<br />
+<sub>Game AI in C++ with minimax, alpha‑beta pruning, iterative deepening and a transposition table.</sub><br />
+<sub><strong>C++ · SFML · Bitboards</strong></sub>
+
+</td>
+<td width="33%" valign="top">
+
+**[WebServer ↗](https://github.com/ayoub-essarghini/WebServer)**<br />
+<sub>HTTP server in C++ with non‑blocking sockets, epoll, config parsing and CGI.</sub><br />
+<sub><strong>C++ · POSIX Sockets · epoll</strong></sub>
+
+</td>
+<td width="33%" valign="top">
+
+**[RobotoJs ↗](https://github.com/ayoub-essarghini/RobotoJs)**<br />
+<sub>A TypeScript frontend framework: components, virtual DOM, state, effects and routing.</sub><br />
+<sub><strong>TypeScript · Virtual DOM</strong></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**[Red Tetris ↗](https://github.com/ayoub-essarghini/Red_Tetris)**<br />
+<sub>Real‑time multiplayer Tetris with rooms, shared piece sequence, chat and tests.</sub><br />
+<sub><strong>React · Node.js · Socket.io</strong></sub>
+
+</td>
+<td width="33%" valign="top">
+
+**[Inception of Things ↗](https://github.com/ayoub-essarghini/IOT-inception-of-things)**<br />
+<sub>Kubernetes with K3s/K3d, app routing and GitOps sync through Argo CD.</sub><br />
+<sub><strong>Kubernetes · Argo CD · Vagrant</strong></sub>
+
+</td>
+<td width="33%" valign="top">
+
+**[cub3d ↗](https://github.com/ayoub-essarghini/cub3d)**<br />
+<sub>First‑person maze renderer in C using DDA raycasting, textures and a minimap.</sub><br />
+<sub><strong>C · Raycasting · DDA</strong></sub>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,ts,js,nodejs,react,nextjs,angular,python,cpp,c,postgres,mongodb,docker,kubernetes,linux&perline=8" alt="Java, Spring, TypeScript, JavaScript, Node.js, React, Next.js, Angular, Python, C++, C, PostgreSQL, MongoDB, Docker, Kubernetes and Linux" />
 
 </div>
 
@@ -163,22 +197,25 @@ Includes Vagrant environments and a GitLab setup in the bonus section.
 
 | Area | Technologies |
 | :--- | :--- |
+| **Automation** | n8n · AI agents · Webhooks · REST & GraphQL APIs · Code nodes |
 | **Backend** | Java · Spring Boot · Node.js · Express · Fastify |
-| **Frontend** | TypeScript · Angular · React · Next.js · Tailwind CSS |
-| **Data & messaging** | PostgreSQL · MySQL · MongoDB · RabbitMQ |
-| **Systems** | C · C++ · Linux · Sockets |
-| **Infrastructure** | Docker · Kubernetes · K3s · K3d · Argo CD · Git |
-| **Automation** | n8n · Workflow automation · API integrations |
+| **Frontend** | TypeScript · React · Next.js · Angular · Tailwind CSS |
+| **Data** | PostgreSQL · MySQL · MongoDB · Supabase · RabbitMQ |
+| **Infrastructure** | Docker · Kubernetes · Linux · Argo CD · Git |
 
 <br />
 
-## 04 / What I'm exploring
+## 🐍 05 / Activity
 
-- Domain-driven design and Clean Architecture.
-- Distributed systems and asynchronous communication.
-- Search algorithms and game AI.
-- Deployment automation and GitOps.
-- Connecting applications and services through n8n.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayoub-essarghini/ayoub-essarghini/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayoub-essarghini/ayoub-essarghini/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ayoub-essarghini/ayoub-essarghini/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 
 <br />
 
@@ -186,16 +223,16 @@ Includes Vagrant environments and a GitLab setup in the bonus section.
 
 <div align="center">
 
-### Have something to build?
+### Have a process you want to automate?
 
-I'm open to software engineering opportunities and project collaboration.
+Tell me what you do by hand every day, and I'll show you how n8n can do it for you.
 
-**[contact@ayoub-essarghini.dev](mailto:a.essarghiniy@gmail.com)**
+**[contact@ayoub-essarghini.dev](mailto:a.essarghiniy@gmail.com?subject=n8n%20automation%20project)**
 
 <br />
 
-[Portfolio](https://www.ayoub-essarghini.dev/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ayoub-es-sarghini-839973212) &nbsp; · &nbsp; [Public repositories](https://github.com/ayoub-essarghini?tab=repositories&type=public)
+[Portfolio](https://www.ayoub-essarghini.dev/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ayoub-es-sarghini-839973212) &nbsp; · &nbsp; [Fahemni Tech](https://fahemnitech.com) &nbsp; · &nbsp; [Public repositories](https://github.com/ayoub-essarghini?tab=repositories&type=public)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:312E81,100:EA4B71&height=110&section=footer" alt="" />
 
 </div>
