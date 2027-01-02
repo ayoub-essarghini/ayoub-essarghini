@@ -236,7 +236,7 @@ Tell me what you do by hand every day, and I'll show you how n8n and an AI agent
 
 <br />
 
-[Portfolio](https://ayoub-essarghini.com/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ayoub-es-sarghini-839973212) &nbsp; · &nbsp; · &nbsp; [Public repositories](https://github.com/ayoub-essarghini?tab=repositories&type=public)
+[Portfolio](https://ayoub-essarghini.com/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ayoub-es-sarghini-839973212) &nbsp; · &nbsp; [Public repositories](https://github.com/ayoub-essarghini?tab=repositories&type=public)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:312E81,100:EA4B71&height=110&section=footer" alt="" />
 
